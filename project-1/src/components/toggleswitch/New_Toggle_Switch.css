@@ -1,0 +1,25 @@
+.new_toggle_switch{
+    background: #d3d3d3;
+    width: 25%;
+    padding: 30px 10px;
+    text-align: left;
+    border-radius: 100px;
+}
+.switch_background{
+    background: red;
+    width: 10%;
+    text-align: center;
+    border-radius: 94px;
+    padding: 50px;
+    border: 4px solid white;
+}
+.ON{
+    background: green;
+    color: white;
+    transform: translateX(178px);
+}
+.OFF{
+    background: red;
+    color: white;
+    transform: translateX(0);
+}
